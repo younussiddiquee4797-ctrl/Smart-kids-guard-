@@ -1,0 +1,9 @@
+{
+  "name": "Copy of  Smart Kids Guard",
+  "description": "A comprehensive parental control and child safety application featuring real-time tracking, app management, and AI-powered safety insights.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
